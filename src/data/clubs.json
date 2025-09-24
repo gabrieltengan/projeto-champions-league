@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Ajax"
+  },
+  {
+    "id": 2,
+    "name": "Arsenal"
+  },
+  {
+    "id": 3,
+    "name": "Atalanta"
+  },
+  {
+    "id": 4,
+    "name": "Athletic Club"
+  },
+  {
+    "id": 5,
+    "name": "Atlético de Madrid"
+  },
+  {
+    "id": 6,
+    "name": "Borussia Dortmund"
+  },
+  {
+    "id": 7,
+    "name": "Barcelona"
+  },
+  {
+    "id": 8,
+    "name": "Bayern München"
+  },
+  {
+    "id": 9,
+    "name": "Benfica"
+  },
+  {
+    "id": 10,
+    "name": "Bodø/Glimt"
+  },
+  {
+    "id": 11,
+    "name": "Chelsea"
+  },
+  {
+    "id": 12,
+    "name": "Club Brugge"
+  },
+  {
+    "id": 13,
+    "name": "Copenhagen"
+  },
+  {
+    "id": 14,
+    "name": "Eintracht Frankfurt"
+  },
+  {
+    "id": 15,
+    "name": "Galatasaray"
+  },
+  {
+    "id": 16,
+    "name": "Inter Milan"
+  },
+  {
+    "id": 17,
+    "name": "Juventus"
+  },
+  {
+    "id": 18,
+    "name": "Kairat Almaty"
+  },
+  {
+    "id": 19,
+    "name": "Bayer Leverkusen"
+  },
+  {
+    "id": 20,
+    "name": "Liverpool"
+  },
+  {
+    "id": 21,
+    "name": "Manchester City"
+  },
+  {
+    "id": 22,
+    "name": "Marseille"
+  },
+  {
+    "id": 23,
+    "name": "Monaco"
+  },
+  {
+    "id": 24,
+    "name": "Napoli"
+  },
+  {
+    "id": 25,
+    "name": "Newcastle United"
+  },
+  {
+    "id": 26,
+    "name": "Olympiacos"
+  },
+  {
+    "id": 27,
+    "name": "Pafos"
+  },
+  {
+    "id": 28,
+    "name": "Paris Saint-Germain"
+  },
+  {
+    "id": 29,
+    "name": "PSV Eindhoven"
+  },
+  {
+    "id": 30,
+    "name": "Qarabağ"
+  },
+  {
+    "id": 31,
+    "name": "Real Madrid"
+  },
+  {
+    "id": 32,
+    "name": "Slavia Prague"
+  },
+  {
+    "id": 33,
+    "name": "Sporting CP"
+  },
+  {
+    "id": 34,
+    "name": "Tottenham Hotspur"
+  },
+  {
+    "id": 35,
+    "name": "Union Saint-Gilloise"
+  },
+  {
+    "id": 36,
+    "name": "Villarreal"
+  }
+]
